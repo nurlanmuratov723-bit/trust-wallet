@@ -1,0 +1,2 @@
+# trust-wallet
+index.html
